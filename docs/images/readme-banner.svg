@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="ReelMate - 브랜드 가이드와 내 편집 스타일로, 협찬 릴스 초안을 만듭니다">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6f8"/><stop offset="1" stop-color="#fbe1e8"/></linearGradient></defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <circle cx="1130" cy="30" r="120" fill="#d0456a" opacity="0.10"/>
+  <circle cx="60" cy="290" r="90" fill="#d0456a" opacity="0.10"/>
+  <g transform="translate(335.0,38)">
+<rect x="0" y="6" width="104" height="104" rx="28" fill="#d0456a"/>
+<rect x="0" y="6" width="104" height="104" rx="28" fill="url(#rg)" opacity="0.0"/>
+<g fill="#ffffff" opacity="0.9">
+  <rect x="14" y="18" width="12" height="9" rx="2.5"/><rect x="14" y="40" width="12" height="9" rx="2.5"/>
+  <rect x="14" y="62" width="12" height="9" rx="2.5"/><rect x="14" y="84" width="12" height="9" rx="2.5"/>
+  <rect x="78" y="18" width="12" height="9" rx="2.5"/><rect x="78" y="40" width="12" height="9" rx="2.5"/>
+  <rect x="78" y="62" width="12" height="9" rx="2.5"/><rect x="78" y="84" width="12" height="9" rx="2.5"/>
+</g>
+<path d="M42 36 L70 58 L42 80 Z" fill="#ffffff" stroke="#ffffff" stroke-width="6" stroke-linejoin="round"/>
+<path d="M96 -4 l5 11 l11 5 l-11 5 l-5 11 l-5 -11 l-11 -5 l11 -5 Z" fill="#f2a33a"/>
+</g>
+  <g font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif">
+    <text x="475.0" y="132" font-size="92" font-weight="800" fill="#3a1a24" textLength="390" lengthAdjust="spacingAndGlyphs">ReelMate</text>
+    <text x="600" y="189" font-size="30" font-weight="600" fill="#6a4350" text-anchor="middle">브랜드 가이드와 내 편집 스타일로, 협찬 릴스 초안을 만듭니다</text>
+    <rect x="226.7" y="222" width="178.0" height="48" rx="24" fill="#ffffff" stroke="#f2cfd9" stroke-width="2"/><text x="315.7" y="253" font-size="21" font-weight="700" fill="#ad3155" text-anchor="middle">CLIP 장면 분류</text><rect x="422.7" y="222" width="157.5" height="48" rx="24" fill="#ffffff" stroke="#f2cfd9" stroke-width="2"/><text x="501.5" y="253" font-size="21" font-weight="700" fill="#ad3155" text-anchor="middle">Whisper 자막</text><rect x="598.2" y="222" width="166.9" height="48" rx="24" fill="#ffffff" stroke="#f2cfd9" stroke-width="2"/><text x="681.6" y="253" font-size="21" font-weight="700" fill="#ad3155" text-anchor="middle">Gemini 편집안</text><rect x="783.1" y="222" width="190.2" height="48" rx="24" fill="#ffffff" stroke="#f2cfd9" stroke-width="2"/><text x="878.2" y="253" font-size="21" font-weight="700" fill="#ad3155" text-anchor="middle">CapCut 내보내기</text>
+  </g>
+</svg>
